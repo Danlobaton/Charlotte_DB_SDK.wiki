@@ -13,4 +13,4 @@ Import the SDK into your Python project and then create a Charlotte_DB object us
      
                   db = CHARLOTTE_DB('12.345.678:5000','sometoken')
 
-You're done! Charlotte_DB was made with ease of use in mind so the installation and setup process does not involve anything else
+You're done! Charlotte_DB was made with ease of use in mind.
