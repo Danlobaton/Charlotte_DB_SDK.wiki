@@ -3,7 +3,7 @@ Welcome to the Charlotte_DB SDK wiki!
 
 Charlotte_DB SDK is a simple yet powerful SDK designed and built with the needs of Machine Learning engineers in mind. 
 
-The main goal of this library is to take many of the burdens away from engineers and developers by providing them with a simple SDK to easily interact with Charlotte_DB
+The main goal of this library is to take many of the burdens away from engineers and developers by providing them with a simple SDK to easily interact with Charlotte_DB.
 
 ### Before You Begin
 Make sure to contact the Charlotte.AI team in order to get your API key and server's API in order have everything you need to get started!
