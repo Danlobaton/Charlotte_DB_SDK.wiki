@@ -23,4 +23,6 @@ You can easily setup Charlotte_DB, create a table, add objects, get an object, a
                   #Delete that same object and print the status of the operation
                   print(db.delete_object(table_name,'field_1','Green'))
 
+Charlotte_DB is pretty easy and straight forward to use. But if you have any questions or concerns, dont be afraid to reach out and ask! or even better, contribute and submit a pull request
+
                   
