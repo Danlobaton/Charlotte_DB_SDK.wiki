@@ -1,0 +1,1 @@
+The Charlotte_DB SDK is cross compatible from Python 2.7 to 3.4
