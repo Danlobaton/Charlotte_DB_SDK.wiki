@@ -1,7 +1,10 @@
-# Charlotte DB SDK
+# Charlotte_DB SDK
+Welcome to the Charlotte_DB SDK wiki!
 
-*A lightning fast SDK for a lightning fast database* 
+Charlotte_DB SDK is a simple yet powerful SDK designed and built with the needs of Machine Learning engineers in mind. 
+The main goal of this library is to take many of the burdens away from engineers and developers by providing them with a simple SDK to easily interact with Charlotte_DB
 
-Charlotte DB SDK as a simple yet powerful SDK designed and built with the needs of Machine Learning in mind. This library's main goal is to take many of the burdens away from engineers and developers by providing them with a simple SDK for for the machine learning focused Charlotte DB.
+### Before You Begin
+Make sure to contact the Charlotte.AI team in order to get your API key and server's API in order have everything you need to get started!
 
 -Cheers!
