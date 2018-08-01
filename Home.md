@@ -8,4 +8,6 @@ The main goal of this library is to take many of the burdens away from engineers
 ### Before You Begin
 Make sure to contact the Charlotte.AI team in order to get your API key and server's API in order have everything you need to get started!
 
+If you still have more questions about Charlotte_DB or want to go ahead and get an API key you can reach me at dany@charlotteai.co
+
 -Cheers!
