@@ -8,6 +8,10 @@ You can easily setup Charlotte_DB, create a table, add objects, get an object, a
                   IP_ADDRESS = 'http://www.charlottedb.online/'
                   db = CHARLOTTE_DB(IP_ADDRESS, TOKEN)
                   
+The `IP_ADDRESS` is the IP address of the server where Charlotte_DB is currently installed. If your project requires its own dedicated server for Charlotte_DB, the team would be happy to assist.
+
+The `TOKEN` is the access key provided by someone from Charlotte.AI that allows a system to access Charlotte_DB
+
                   #Define table fields and table name
                   fields = ['field 1','field 2', 'field_3']
                   table_name = 'demo_table'
